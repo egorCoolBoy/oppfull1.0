@@ -1,0 +1,19 @@
+<changelist name="Uncommitted_changes_before_Checkout_at_18_12_2025_0_04_[Changes]" date="1765991104998" recycled="true" deleted="true">
+  <option name="PATH" value="$PROJECT_DIR$/.idea/.idea.Back.dir/.idea/shelf/Uncommitted_changes_before_Checkout_at_18_12_2025_0_04_[Changes]/shelved.patch" />
+  <option name="DESCRIPTION" value="Uncommitted changes before Checkout at 18.12.2025 0:04 [Changes]" />
+  <binary>
+    <option name="BEFORE_PATH" value="obj/project.nuget.cache" />
+    <option name="AFTER_PATH" value="obj/project.nuget.cache" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/.idea.Back.dir/.idea/shelf/Uncommitted_changes_before_Checkout_at_18_12_2025_0_04_[Changes]/project.nuget.cache" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="obj/Debug/net8.0/Diagramma Ganta.AssemblyInfoInputs.cache" />
+    <option name="AFTER_PATH" value="obj/Debug/net8.0/Diagramma Ganta.AssemblyInfoInputs.cache" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/.idea.Back.dir/.idea/shelf/Uncommitted_changes_before_Checkout_at_18_12_2025_0_04_[Changes]/Diagramma Ganta.AssemblyInfoInputs.cache" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="obj/Debug/net8.0/Diagramma Ganta.assets.cache" />
+    <option name="AFTER_PATH" value="obj/Debug/net8.0/Diagramma Ganta.assets.cache" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/.idea.Back.dir/.idea/shelf/Uncommitted_changes_before_Checkout_at_18_12_2025_0_04_[Changes]/Diagramma Ganta.assets.cache" />
+  </binary>
+</changelist>

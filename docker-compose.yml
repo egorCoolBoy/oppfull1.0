@@ -1,0 +1,36 @@
+version: "3.9"
+
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: postgres_db
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: gantt_db
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  backend:
+    build: ./Backend/oppBack      # путь до Dockerfile бэка
+    container_name: gantt_backend
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: http://+:5000
+      ConnectionStrings__DefaultConnection: "Host=db;Port=5432;Database=gantt_db;Username=user;Password=password"
+    depends_on:
+      - db
+    ports:
+      - "5000:5000"
+
+  frontend:
+    build: ./oppFront/Front       # путь до Dockerfile фронта
+    container_name: gantt_frontend
+    depends_on:
+      - backend
+    ports:
+      - "3000:8080"  # порт хоста:порт контейнера
+volumes:
+  db_data:
